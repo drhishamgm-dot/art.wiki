@@ -1,1 +1,1 @@
-![ارت بلاز أكبر مستورد وموزع لمنتجات الديكور الداخلي والخارجي](http://art-plaza.net/wp-content/uploads/2025/07/cropped-image-removebg-preview-1.webp)
+![ارت بلاز أكبر مستورد وموزع لمنتجات الديكور الداخلي والخارجي](https://art-plaza.net/wp-content/uploads/2025/07/cropped-images.png)
